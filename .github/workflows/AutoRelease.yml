@@ -127,6 +127,7 @@ jobs:
         set /p var_build=<new_version.txt
         git status
         git add plugin/manifest.json
+        git add testdata/updates.xml
         git commit -m "Auto version bump for Version %var_build%"
         git push
         git rev-parse --verify HEAD > commit_sha.txt
