@@ -117,6 +117,8 @@ jobs:
         zipFilePath: eslint/WebToEpub${{ steps.extension-version.outputs.version }}.zip
         crxFilePath: eslint/WebToEpub${{ steps.extension-version.outputs.version }}.crx
         privateKey: ${{ secrets.CHROMIUM_EXTENSION_PRIVATE_KEY }}
+        updateXmlPath: testdata/updates.xml
+        updateXmlCodebaseUrl: https://github.com/kevin01523/WebToEpub/releases/download/developer-build/WebToEpub${{ steps.extension-version.outputs.version }}.crx
 
     - name: commit/ push git changes
       shell: cmd
