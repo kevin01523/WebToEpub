@@ -4,7 +4,7 @@ name: Auto release developer-build
 
 on:
   push:
-    branches: [ ExperimentalTabMode ]
+    branches: [ ExperimentalTabMode, crx_test ]
   workflow_dispatch:
     inputs:
       version:
@@ -43,8 +43,8 @@ jobs:
         git status
         git branch --show-current > git_branch.txt
         set /p var_git_branch=<git_branch.txt
-        if NOT "ExperimentalTabMode"=="%var_git_branch%" (
-          echo this workflow only works in the ExperimentalTabMode branch
+        if NOT "crx_test"=="%var_git_branch%" (
+          echo this workflow only works in the crx_test branch
           exit 1
         )
 
