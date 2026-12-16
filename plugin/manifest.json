@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "WebToEpub",
-  "version": "1.0.15.20",
+  "version": "1.0.15.21",
   "update_url": "https://raw.githubusercontent.com/kevin01523/WebToEpub/crx_test/testdata/updates.xml",
   "default_locale": "en",
   "icons": {
